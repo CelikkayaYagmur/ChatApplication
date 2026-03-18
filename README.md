@@ -1,1 +1,1 @@
-# ChatApplication The Youtube video link of the applications explaining
+The Youtube video link of the applications explaining
